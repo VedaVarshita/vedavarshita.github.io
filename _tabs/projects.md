@@ -49,3 +49,11 @@ Daily air-quality forecasting with rigorous stationarity analysis, smoothing, an
 
 - **~20–30% RMSE reduction** vs naive baselines through proper preprocessing and stationarity handling
 - ADF testing, ACF/PACF-guided ARIMA order selection, time-aware validation
+
+### Earlier coursework
+
+A few smaller exercises from earlier in my ML journey, kept here for completeness.
+
+- [Identify Customer Segments](https://github.com/VedaVarshita/Identify-Customer-Segments) — customer segmentation on demographic data (Udacity / Arvato Bertelsmann)
+- [Flower Species Recognition](https://github.com/VedaVarshita/Flower-Species-Recognition) — image classifier for 102 flower species, deployed as a CLI (Udacity, Intro to ML with TensorFlow)
+- [Identification of Potential Donors](https://github.com/VedaVarshita/Identification-of-potential-donars-Udacity) — census-data classification exercise (Udacity)
